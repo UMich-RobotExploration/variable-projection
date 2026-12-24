@@ -1,0 +1,9 @@
+.git
+.venv
+build*
+examples/matlab
+examples/data/sphere_sweep
+examples/data/cosmobench
+examples/data/nebula
+examples/data/**/gpu_results.json
+examples/data/**/cached_results
